@@ -2,6 +2,10 @@
 # HydroWatch SA
 ### AI-Powered Municipal Water Management and Leak Detection Platform
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_HydroWatch_SA-success?style=for-the-badge)](https://hydrowatchsa.streamlit.app)
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Source-black?style=for-the-badge)](https://github.com/buildwithntiyiso/HydroWatchSA)
+
 HydroWatch SA is a Python-based prototype designed to demonstrate how artificial intelligence and data analytics can support municipal water management in South Africa.
 
 The platform analyses water-monitoring data, identifies unusual flow patterns, forecasts water demand and helps prioritise potential water infrastructure incidents.
