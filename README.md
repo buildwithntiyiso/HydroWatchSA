@@ -22,6 +22,24 @@ The project explores how data-driven decision support can contribute to more eff
 - **Incident Management:** Displays detected anomalies, prioritises incidents and supports human review.
 - **Reports and Analytics:** Explore monitoring results and export relevant data as CSV files.
 
+## Application Screenshots
+
+### 1. Executive Dashboard
+![Executive Dashboard](screenshots/01-executive-dashboard.jpeg)
+
+### 2. Water Monitoring
+![Water Monitoring](screenshots/02-water-monitoring.jpeg)
+
+### 3. AI Leak Detection
+![AI Leak Detection](screenshots/03-ai-leak-detection.jpeg)
+
+### 4. Demand Forecasting
+![Demand Forecasting](screenshots/04-demand-forecasting.jpeg)
+
+### 5. Incident Management
+![Incident Management](screenshots/05-Incident-Management.jpeg)
+
+
 ## Technology Stack
 
 | Technology | Purpose |
